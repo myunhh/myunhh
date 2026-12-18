@@ -14,11 +14,15 @@
 ## About Me
 
 I am an undergraduate student at **Soongsil University** and a Undergrad Researcher at **Advanced Intelligent Computing Architecture(AICA) Laboratory**.  
-My interests lie in **AI optimization** and **Solving Everyday's Problem with Tech**, with a focus on building practical solutions.
+My interests lie in **AI optimization** and **Solving Everyday's Problem with Tech**, and focus on building practical solutions with AI.
 
-- Studying and researching AI optimization
-- Working primarily with Python, especially PyTorch
-- Exploring software development across web, systems, and mobile platforms
+## Research
+
+### Primary
+- **Diffusion Optimization**
+
+### TODO
+- **Full-Duplex omni modal LLM Optimization**
 
 ## Tech Stack
 
@@ -33,19 +37,14 @@ My interests lie in **AI optimization** and **Solving Everyday's Problem with Te
 
 ## Selected Projects
 
-- [**MD-Note**](https://apps.apple.com/kr/app/md-note/id6785716593) - Ver 3.0 Published! / Can Use in Ipad!
-- [**Essentia Harness**](https://github.com/myunhh/Essentia) - New! / Routing Based Research, Dev Harness
-- [**Scaffolding Learn**](https://github.com/Scaffolding-Learn) - New! / Reducing Gap with AI - Don't let AI "just do" the job. Understand it.
-- [**GeneUI**](https://github.com/myunhh/GeneUI)
+- [**MD-Note**](https://apps.apple.com/kr/app/md-note/id6785716593) - Ver 3.0 Published! / Can Use on Ipad!
+- [**Scaffolding Learn**](https://github.com/Scaffolding-Learn) - Reducing Gap between You and AI. Don't let AI "just do" the job. Understand it.
+- [**Study Dock**](https://github.com/myunhh/Study-Dock) - Study Assistant for Univ Student. Upload Lecture Note, Record Class, Study with AI.
+- [**Next Lab**](https://github.com/myunhh/NextLab) - From Paper to Your Own Research. Not Just Read, Think and Research. 
+- [**Folio**](https://github.com/myunhh/Folio) - WHen AI Makes HTML Artifact. Upload It and Read Everywhere. (Need TailScale) 
+- [**Essentia Harness**](https://github.com/myunhh/Essentia) - Routing Based Research Assistant Harness.
 - **And Other Side Project / Researchs**
 
 ## My Token Usage
 
-[![Tokscale Stats](https://tokscale.ai/api/embed/myunhh/svg?view=3d&compact=1)](https://tokscale.ai/u/myunhh)
-
-## GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=myunhh&theme=transparent" alt="Yunhong Min's GitHub stats" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=myunhh&theme=transparent" alt="Most used languages" />
-</p>
+[![Tokscale Stats](https://tokscale.ai/api/embed/myunhh/svg?view=2d&compact=1)](https://tokscale.ai/u/myunhh)
